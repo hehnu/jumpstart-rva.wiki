@@ -15,5 +15,6 @@
 > > * comment on remove their own comments on posts
 > > * set their own profile picture
 
-> > Tested routing and hooks  with Postman and MongoDB Realm.
+
+> > Tested routing and hooks with Postman and MongoDB Realm.
 
